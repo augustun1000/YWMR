@@ -1,14 +1,15 @@
 [package]
-name = "drm-07"
-version = "0.1.0"
+name = "wayland-09"
+version = "0.1.1"
 edition = "2021"
 
 [dependencies]
-
-[workspace]
+wayland-client = "=0.31.15"
 
 [profile.release]
 opt-level = 2
 lto = "fat"
 codegen-units = 1
 panic = "abort"
+
+[workspace]
